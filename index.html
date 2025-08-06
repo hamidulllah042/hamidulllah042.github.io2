@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>HaMiD</title>
+<style>
+  html, body {
+    height: 100%;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  body {
+    flex-direction: column;
+  }
+  .logo {
+    font-size: 90px;
+    font-weight: 700;
+    user-select: none;
+    margin-bottom: 40px;
+  }
+  /* رنگ‌های لوگوی گوگل (RGB) */
+  .logo span:nth-child(1) { color: #4285F4; } /* آبی */
+  .logo span:nth-child(2) { color: #EA4335; } /* قرمز */
+  .logo span:nth-child(3) { color: #FBBC05; } /* زرد */
+  .logo span:nth-child(4) { color: #4285F4; } /* آبی */
+  .logo span:nth-child(5) { color: #34A853; } /* سبز */
+  .logo span:nth-child(6) { color: #EA4335; } /* قرمز */
+
+  form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 584px;
+  }
+  input[type="text"] {
+    width: 100%;
+    padding: 14px 20px;
+    font-size: 18px;
+    border: 1px solid #dfe1e5;
+    border-radius: 24px;
+    box-shadow: 0 2px 5px rgb(0 0 0 / 0.2);
+    outline: none;
+    transition: box-shadow 0.3s ease;
+  }
+  input[type="text"]:focus {
+    border-color: #4285F4;
+    box-shadow: 0 0 8px #4285F4;
+  }
+  .buttons {
+    margin-top: 30px;
+    display: flex;
+    gap: 10px;
+  }
+  button {
+    background-color: #f8f9fa;
+    border: 1px solid #f8f9fa;
+    border-radius: 4px;
+    color: #3c4043;
+    font-size: 14px;
+    padding: 10px 20px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  button:hover {
+    background-color: #f1f3f4;
+    border: 1px solid #c6c6c6;
+  }
+  @media (max-width: 500px) {
+    .logo {
+      font-size: 60px;
+      margin-bottom: 25px;
+    }
+    input[type="text"] {
+      font-size: 16px;
+      padding: 12px 16px;
+    }
+    button {
+      font-size: 13px;
+      padding: 9px 14px;
+    }
+  }
+</style>
+</head>
+<body>
+  <div class="logo" aria-label="HaMiD logo">
+    <span>H</span><span>a</span><span>M</span><span>i</span><span>D</span>
+  </div>
+  <form method="GET" action="https://www.google.com/search" target="_blank" role="search" aria-label="Google search form">
+    <input type="text" name="q" aria-label="Search" placeholder="Search HaMiD or Google" required autocomplete="off" />
+    <div class="buttons">
+      <button type="submit" name="btnG">Google Search</button>
+      <button type="submit" name="btnI" formaction="https://www.google.com/doodles" formtarget="_blank">I'm Feeling Lucky</button>
+    </div>
+  </form>
+</body>
+</html>
